@@ -1,0 +1,27 @@
+.dash{
+    background-color: darkblue;
+    border-radius: 10px;
+    position: relative;
+    text-align: center;
+}
+.dash h1{
+    padding: 1rem;
+}
+.dash img{
+    position: absolute;
+    width: 10rem;
+    height: 10rem;
+    left: 3rem;
+    right: 3rem;
+    bottom: 2rem;
+    animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
